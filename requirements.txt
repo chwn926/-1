@@ -1,0 +1,13 @@
+requests>=2.32.0
+# 비동기 http 요청
+httpx>=0.28.0
+# 데이터 검증
+pydantic>=2.0.0
+# 데이터 처리 및 csv 저장
+pandas>=2.3.0
+# Parquet 파일 저장/읽기
+pyarrow>=21.0.0
+# 테스트
+pytest>=8.0.0
+# 코드 스타일 검사
+ruff>=0.12.0
